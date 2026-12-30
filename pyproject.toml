@@ -11,7 +11,7 @@ dependencies = [
     # Parquet engine for the OSRM route-distance checkpoints in
     # distance_utilities.add_route_distance(). Used via pandas.to_parquet,
     # so it never shows up as a direct import.
-    "pyarrow>=16.0",
+    "pyarrow>=26.0.1",
     "matplotlib>=3.9",
     "seaborn>=0.13",
     "folium>=0.17",
